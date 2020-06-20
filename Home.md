@@ -1,0 +1,3 @@
+Welcome to the Pagina-pessoal-Gatsby wiki!
+
+https://www.npmjs.com/package/react-slideshow-image
