@@ -4,6 +4,8 @@ https://www.npmjs.com/package/react-slideshow-image
 
 https://github.com/axios/axios
 
+npm install --save gatsby-plugin-google-analytics
+
 npm install -g lighthouse
 
 use --> lighthouse "http://localhost:9000/"
